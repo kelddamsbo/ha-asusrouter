@@ -122,7 +122,7 @@ class ARDeviceEntity(ScannerEntity):
         )
         # An empty name would overwrite the existing device name
         if name:
-            device_info["name"] = name
+            device_info.name = name
 
         return device_info
 
