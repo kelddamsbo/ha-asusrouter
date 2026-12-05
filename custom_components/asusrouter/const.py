@@ -22,11 +22,9 @@ from homeassistant.components.binary_sensor import BinarySensorDeviceClass
 from homeassistant.components.button import ButtonDeviceClass
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 from homeassistant.components.update import UpdateDeviceClass
-from homeassistant.helpers.device_registry import (
+from homeassistant.const import (
     ATTR_CONNECTIONS,
     ATTR_IDENTIFIERS,
-)
-from homeassistant.const import (
     CONF_DEVICES,
     CONF_PORT,
     CONF_SCAN_INTERVAL,
