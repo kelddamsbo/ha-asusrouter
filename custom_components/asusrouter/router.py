@@ -402,7 +402,7 @@ class ARDevice:
         # which would remove it while it has no entities on the first setup
         self._device_id = device_registry.async_get_or_create(
             config_entry_id=self._config_entry.entry_id,
-            **self.device_info,
+            **self.device_info.as_dict(),
         ).id
 
         for entry in tracked_entries:
